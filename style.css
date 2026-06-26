@@ -946,6 +946,11 @@ nav .fa-chart-line{
 }
 
 
+.dark-mode-card{
+    background-color: var(--nav-bg) ;
+}
+
+
 .faq{
     background-color: var(--bg-section);
 }
